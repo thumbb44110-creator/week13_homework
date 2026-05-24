@@ -1,0 +1,14 @@
+# Cache and data files
+data/
+*.pkl
+
+# Outputs
+taroko_ndvi_timelapse.gif
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
